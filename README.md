@@ -1,4 +1,4 @@
-# TNA Wrestling — Official Website
+TNA Wrestling website
 
 This repository contains the official static website for our TNA wrestling universe.
 
